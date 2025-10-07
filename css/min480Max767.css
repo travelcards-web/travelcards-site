@@ -1,0 +1,57 @@
+/* All Rights Reserved Travelcards Ltd */
+.content { max-width: 82%; margin: 0px 5% 0px 5%; padding: 0px 4% 0px 4%; }
+
+.promoter { padding: 35px 10% 20px 10%; width: 80%; margin: 0px 0px 0px 0px; }
+
+.main { margin: auto; height: auto; }
+
+.logo { margin: -32px 0px 0px 55%; }
+
+.world { background-image: none; visibility: hidden; display: none; }
+
+/*
+#home{margin:0px 0px 0px 0px; padding:45px 60px 50px 60px;}
+#concept{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#history{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#prizes{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#clients{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#contact{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#conceptImg .img{width:40%; height:auto;max-height:112px;}
+*/
+#testDiv { font-size: 11px; }
+
+#contactIMG .clientA { width: 85%; height: auto; padding: 0px 20px 0px 0px; }
+
+#contactIMG .contactSpan { width: 48%; height: auto; padding: 0px 0px 0px 0px; display: inline-block; text-align: left; }
+
+#header { margin: 0px 10% 0px 0%; }
+
+#contactLeft { font-size: 12px; width: 100%; float: none; }
+
+#contactRight { font-size: 12px; width: 100%; float: none; }
+
+#home .img { width: 23%; height: auto; }
+
+#conceptImg .img { width: 43%; height: auto; margin: 0px 10px 0px 10px; }
+
+#conceptImg2 .img { width: 43%; height: auto; margin: 0px 10px 0px 10px; }
+
+.prizeWinnerCaption { width: 60%; margin: 0px 0px 15px 0px; }
+
+.prizeWinnerCaptionLandscape { width: 50%; margin: 0px 0px 15px 0px; }
+
+.winnerLandscape { width: 100% !important; height: auto !important; }
+
+#winner_1_IMG { width: 40%; }
+
+/* only landscape needs this set */
+#winner_2_IMG { width: 40%; }
+
+#winner_4_IMG { width: 40%; }
+
+.prizeWinnerTwoRow { display: inline-block; width: 49%; vertical-align: top; margin: 5px 0px 10px 0px; padding: 20px 0px 0px 0px; }
+
+.prizeWinnerTwoRow { display: block; width: 90%; padding: 5% 5% 5% 5%; }
+.prizeWinnerTwoRow .prizeWinnerCaptionLandscape { display: inline-block; width: 50%; vertical-align: top; margin: 5px 0px 10px 0px; padding: 0px 10px 0px 15px; }
+
+#prizeDraw-video1 { width: 100% !important; height: auto !important; min-height: 250px !important; }

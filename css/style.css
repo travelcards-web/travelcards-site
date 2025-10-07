@@ -1,0 +1,122 @@
+/* Copyright Travelcards Ltd 2016. All Rights Reserved. */
+/* All Rights Reserved Travelcards Ltd */
+/* CSS Document */
+body { padding: 50px 0px 40px 0px; background-color: #27547b; margin: auto; min-width: 300px; }
+
+a { font-size: 15px; font-family: Arial, Helvetica, sans-serif; color: #ffffff; text-decoration: none; }
+
+a:hover { text-decoration: underline; }
+
+a:active { text-decoration: none; }
+
+p, li { text-align: left; color: #000000; font-family: Arial, Helvetica, sans-serif; font-size: 13px; }
+
+.img { border: 1px solid #727272; }
+
+.hr { width: 90%; }
+
+.image_line { text-align: center; width: 100%; }
+
+.hide { visibility: hidden; display: none; }
+
+.visible { visibility: visible; display: inline; }
+
+.title { font-weight: bold; color: #1b3c62; font-family: Arial, Helvetica, sans-serif; font-size: 18px; }
+
+.titleDiv { text-align: left; display: inline-block; width: 100%; }
+
+.subTitle { text-align: left; display: block; width: 100%; margin: 0; padding: 0; font-size: 16px; }
+
+.clientA { color: #000000; }
+
+.heading2 { text-align: left; color: #1b3c62; font-family: Arial, Helvetica, sans-serif; font-size: 15px; font-weight: bold; }
+
+.clientImg { display: inline-block; padding: 0px 3px 0px 3px; }
+
+.ul { text-align: left; }
+
+.hStart { height: 1px; }
+
+#logo { position: absolute; margin: -30px 0px 0px 60%; padding: 0px 0px 0px 0px; z-index: 1; }
+
+.world { position: fixed; height: 179px; margin-top: 150px; z-index: -1; background-color: #01325d; width: 100%; text-align: center; background-image: url("../images/backgroundJPEG.jpg"); background-position: top; background-repeat: no-repeat; }
+
+.content { display: inline-block; width: 700px; position: relative; margin: 0px 0px 0px 0px; padding: 0px 6% 0px 6%; background-color: #ffffff; background-color: rgba(255, 255, 255, 0.88); height: auto; overflow: hidden; }
+
+.menu { width: 100%; margin: 0px 0px 0px 0px; padding: 0px 0px 0px 0px; }
+
+/*position:relative; display:inline-block; */
+.main { margin: auto; height: auto; text-align: center; }
+
+.promoter { color: #fff; font-family: Arial, Helvetica, sans-serif; font-size: 13px; text-align: center; padding: 35px 0px 20px 0px; margin: 0px 0px 30px 0px; width: 100%; }
+
+.menuNbsp { color: #ffffff; }
+
+.caption { font-size: 12px; color: #000000; font-family: Arial, Helvetica, sans-serif; }
+
+#home { margin: 0px 0px 0px 0px; padding: 45px 5% 50px 5%; width: 90%; }
+
+#concept { margin: 0px 0px 0px 0px; padding: 45px 5% 50px 5%; width: 90%; }
+
+#history { margin: 0px 0px 0px 0px; padding: 45px 5% 50px 5%; width: 90%; }
+
+/*
+#prizes{margin:0px 0px 0px 0px; padding:45px 5% 50px 5%; width:90%;}
+#contactIMG{width:100%; height:auto;text-align:center;}
+#contactIMG .clientA{width:100%; height:auto;padding:0px 10px 0px 0px;max-width:164px;max-height:98px;}
+#contactIMG .contactSpan{width:30%; height:auto;padding:0px 30px 0px 0px;display:inline-block;}
+*/
+#clients { margin: 0px 0px 0px 0px; padding: 45px 5% 50px 5%; width: 90%; }
+
+#contact { margin: 0px 0px 0px 0px; padding: 45px 5% 50px 5%; width: 90%; }
+
+#header { text-align: center; padding: 0px 0px 0px 0px; margin: 0px 10% 0px 3%; width: 80%; z-index: 2; }
+
+#contentWrap { padding: 20px 0px 0px 0px; }
+
+#prizeBR { visibility: hidden; display: none; }
+
+#contactLeft { margin: 0px 0px 0px 0px; padding: 0px 0px 0px 0px; width: 45%; float: left; display: inline-block; font-family: Arial, Helvetica, sans-serif; font-size: 13px; text-align: left; }
+
+#contactRight { margin: 0px 0px 0px 0px; padding: 0px 0px 0px 0px; width: 45%; float: left; display: inline-block; font-family: Arial, Helvetica, sans-serif; font-size: 13px; text-align: left; }
+
+#homeImg .img { max-width: 150px; }
+
+#europeIDLeft { visibility: hidden; display: none; }
+
+#europeIDRight { visibility: visible; display: inline; }
+
+#conceptImg .img { margin: 0px 10px 0px 10px; }
+
+#conceptImg2 .img { margin: 0px 10px 0px 10px; }
+
+#europeIDRight .seasonGreeting { position: relative; left: 50%; margin-left: -125px; }
+
+#privacyPolicy { margin: 0px 0px 0px 0px; padding: 45px 5% 50px 5%; width: 90%; }
+
+.footerLink { font-size: 13px; }
+
+.articleLink { font-size: 13px; color: #000; }
+
+.centerText { text-align: center; }
+
+.prizeWinner { padding: 20px; margin: 5px 0px 10px 0px; border: 1px solid #aaa; }
+
+.winnerIMG { display: inline-block; border: 1px solid #000; }
+
+#winner_1_IMG { display: inline-block; }
+
+#winner_2_IMG { display: inline-block; }
+
+#winner_3_IMG { display: inline-block; }
+
+#winner_4_IMG { display: inline-block; }
+
+.prizeWinnerCaption { display: inline-block; width: 70%; vertical-align: top; margin: 8px 0px 15px 0px; padding: 0px 10px 0px 15px; }
+
+.prizeWinnerCaptionLandscape { display: inline-block; width: 50%; vertical-align: top; margin: 5px 0px 10px 0px; padding: 0px 10px 0px 15px; }
+
+.prizeWinnerTwoRow { display: inline-block; width: 49%; vertical-align: top; margin: 5px 0px 10px 0px; padding: 20px 0px 0px 0px; }
+.prizeWinnerTwoRow .prizeWinnerCaptionLandscape { width: 80%; margin: 5px 0px 10px 0px; padding: 8px 10px 8px 15px; min-height: 30px; }
+
+.div-video { margin: 1em 0em 1em 0em; }

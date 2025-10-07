@@ -1,0 +1,29 @@
+/* All Rights Reserved Travelcards Ltd */
+/* CSS Document */
+#logo { margin: -30px 0px 0px 65%; }
+
+.content { max-width: 82%; margin: 0px 5% 0px 5%; padding: 0px 4% 0px 4%; }
+
+.promoter { padding: 35px 10% 20px 10%; width: 80%; margin: 0px 0px 20px 0px; }
+
+.main { margin: auto; height: auto; text-align: center; }
+
+.world { background-image: none; visibility: hidden; display: none; }
+
+/*
+#home{margin:0px 0px 0px 0px; padding:45px 5% 50px 5%;}
+#concept{margin:0px 0px 0px 0px; padding:45px 5% 50px 5%;}
+#history{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#prizes{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#clients{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+#contact{margin:0px 0px 0px 0px; padding:45px 0px 50px 50px;}
+*/
+#testDiv { font-size: 12px; }
+
+#europeIDLeft { visibility: hidden; display: none; }
+
+#home .img { width: 23%; height: auto; }
+
+#conceptImg .img { margin: 0px 10px 0px 10px; }
+
+#conceptImg2 .img { margin: 0px 10px 0px 10px; }

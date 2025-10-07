@@ -1,0 +1,371 @@
+<!DOCTYPE html><!-- Copyright Travelcards Ltd 2016. All Rights Reserved. -->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Travelcards Ltd</title>
+<!--
+<link rel="shortcut icon" href="http://www.travelcards.eu.com/images/travelcards_favicon.ico" />
+-->
+<link rel="stylesheet" type="text/css" href="css/style.css" media="screen" />
+<link rel="stylesheet" type="text/css" media="only screen and (max-width: 479px)" href="css/max479.css" />
+<link rel="stylesheet" type="text/css" media="only screen and (min-width: 480px) and (max-width: 767px)" href="css/min480Max767.css" />
+<link rel="stylesheet" type="text/css" media="only screen and (min-width: 768px) and (max-width: 991px)" href="css/min768Max991.css" />
+<link rel="stylesheet" type="text/css" media="only screen and (min-width: 992px) and (max-width: 1381px)" href="css/min992Max1381.css" />
+<link rel="stylesheet" type="text/css" media="only screen and (min-width: 1382px)" href="css/min1382.css" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<!--
+<script  type='text/javascript' src='js/jquery-1.11.1.min.js'></script>
+<script  type='text/javascript' src='js/travelcardsJS_jq.js'></script>
+-->
+<script  type='text/javascript' src='js/jquery-1.11.1.min.js'></script>
+<script  type='text/javascript' src='js/app.min.js'></script>
+
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-47208233-1', 'travelcards.eu.com');
+  ga('send', 'pageview');
+
+</script>
+
+
+</head>
+
+<body id="body" onload="hideAll();resizeAction('home','false');"><!--  resizeAction();    resizeAction('home','false');    <body id="body" onload="hideAll(); showHome();" onresize="myResize();"> -->
+<div id="_" style="display:inline; width:100%; height:1px; padding:0px 0px 0px 0px; margin:0px 0px 0px 0px;"></div><!---->
+<noscript> <!-- only block elements in noscript tag -->
+  <p style="background-color:#F00; padding:20px; font-size:14px; padding-left:25%; padding-right:25%;">
+    This site requires JavaScript to be viewed to its most potential. You are seeing this text most likely because your JavaScript has been turned off. Luckily, we have not left you out, and you can see a basic version with all the same information below.
+  </p>
+  <style>
+	.hide {visibility:visible; display:inline;}
+    .contentWrap{height:auto; padding:0px 0px 0px 0px;}
+    .content{padding:35px 0px 50px 0px;}
+	.clientA{max-width:400px;text-align:left;padding:0px 0px 0px 0px;}
+	p,#mjrPrizeWner{padding:0px 50px 0px 50px;}
+  </style>
+</noscript>
+<script  type="text/javascript">
+//<![CDATA[
+var notIE = true;
+//]]>
+</script>
+<div id="ieDiv" style="display:none;visibility:hidden;"></div>
+<!--[if lte IE 9]>
+  <p style="background-color:#F00; padding:20px; font-size:14px; padding-left:20%; padding-right:20%;">
+    Unfortunately this site does not support Internet Explorer 9 or earlier. You can update your version of Internet Explorer, or use a different browser such as the latest version of Chrome, Firefox or Opera. Please accept our most sincere apologies for this. A basic version of this site can be seen below.
+  </p>
+  	<script  type="text/javascript">
+ 		notIE = false;
+		$( "#ieDiv" ).html('false');
+    </script>
+    <style>
+    .hide {visibility:visible; display:inline;}
+    .contentWrap{height:auto; padding:0px 0px 0px 0px;}
+    .content{padding:35px 0px 50px 0px;}
+	.clientA{max-width:400px;text-align:left;padding:0px 0px 0px 0px;}
+	p,#mjrPrizeWner{padding:0px 50px 0px 50px;}
+  </style>
+<![endif]-->
+<div id="testDiv" style="display:none;visibility:hidden;"><p id="pageP"></p></div>
+
+<div id="world" class="world"><!--<img src="images/backgroundJPEG.jpg" width="800" height="179" alt="worldImage" />--></div>
+<div class="main" id="main"><!--start of main div -->
+  
+  <div class="header" id="header"><!-- header -->
+    <span id="menu" class="menu">
+	<!---->
+	  <a id="menuHome" href="#_" onclick="hideAll(); resizeAction('home','false');">Home</a><span class="menuNbsp">&nbsp;|&nbsp;</span> <!-- hideAll();  -->
+      <a id="menuConcept" href="#_" onclick="hideAll(); resizeAction('concept','false');">Travelcards Concept</a><span class="menuNbsp">&nbsp;|&nbsp; </span>
+      <a id="menuHistory" href="#_" onclick="hideAll(); resizeAction('history','false');">History</a>
+      <span class="menuNbsp" id="prizeSpan">&nbsp;|&nbsp; </span><div class="menuNbsp" id="prizeBR" class="hide"><br /></div>
+	  <a id="menuClients" href="#_" onclick="hideAll(); resizeAction('clients','false');">Clients</a><span class="menuNbsp">&nbsp;|&nbsp; </span>
+      <a id="menuContact" href="#_" onclick="hideAll(); resizeAction('contact','false');">Contact Us</a>
+	</span>
+  </div><!-- header -->
+  <!--  -->
+  
+  <div id="logo"><img src="images/travelcards_logo2_24bit.png" id="logoImg" width="160" height="102" alt="Travelcards Logo" /></div>
+
+<div id="contentWrap">
+  <div id="content" class="content"> 
+      <div id="home" class="hide"><!--home -->
+        <div class="titleDiv"><span class="title">Home</span></div>
+        <hr />
+		<p>
+			A cabin with up to 400 pax seated in a confined area for hours, provides an ideal sales environment for innovative products. 
+            <br/><br/>
+      		The Travelcard produces a no risk, high revenue onboard product for airlines from the profits obtained from the cards themselves plus enhanced sales of other onboard goods and services used as prizes.
+        </p>
+        <p class="image_line" id="homeImg">
+        	<br/>
+			<img src="images/thomsonFront.jpg" id="bmi_cards" width="100%" height="auto" class="img" />
+			<img src="images/monarch_cards.jpg" id="monarch_cards" width="100%" height="auto" class="img" />
+			<img src="images/travelcardsGeneric.jpg" id="thomson_cards" width="100%" height="auto" class="img" />
+			<img src="images/thomascook_cards.jpg" id="thomascook_cards" width="100%" height="auto" class="img" />
+		</p>
+        <hr />   
+    </div><!--home -->
+<div id="concept" class="hide"><!--concept -->
+    <div class="titleDiv"><span class="title">Travelcards concept</span></div>
+    <hr  />
+		<p>
+        Any additional on board income is always welcome. Under current EU regulations Travelcards are treated as onboard consumables and do not attract VAT or duty. All Travelcards are manufactured to the highest possible standards, and have been designed specifically for the world wide travel industry.	
+			<br/><br/>
+        With a better than a 1 in 6 chance of winning a prize, Travelcards' scratchcards are very popular with pax and crew alike, and high value wins attract positive publicity for our clients.
+    </p>
+		<p class="image_line" id="conceptImg">
+		<a class="clientA" href="images/LivingstonCardsweb.jpg">Card Fan</a><br />
+            <a class="clientA" href="images/LivingstonScreen_web.jpg">Interactive Screen</a><br />
+    </p>  
+    <p>
+    We pioneered and operate the 'no purchase necessary' redemption route, making it legal to sell our cards on UK domestic flights.
+    <br /><br />
+    </p>
+
+
+            <br /><hr  />
+</div><!--concept -->
+ 
+<div id="history" class="hide"><!--history --> 
+  <div class="titleDiv"><span class="title">History</span></div>
+            <hr  />
+            <p>
+            The founders of Travelcards Ltd introduced the world's first revenue generating scratch cards to the travel industry in 1996 following extensive investigation by one of the UK's top aviation lawyers. This innovative product was first launched by Britannia Airways in the UK followed by Britannia Sweden in 1997 and Premiair Airways (DK) in 1999. 
+            <br/>
+            </p> 
+			<table style="float:right; margin:10px;">
+				<caption class="caption" align="bottom">The very first airline scratchcard</caption>
+			<tr>
+    			<td id="historyImg">
+					<a class="clientA" href="images/britannia_card.jpg">Britannia Card</a><br />
+				</td>
+    		</tr>
+			</table>
+			<p>	
+            Following this success, many charter, leisure and no frills airlines have introduced our product, and we have now supplied over 100 million Travelcards to airlines throughout Europe. Our clients have made more than £75 million net profit from Travelcards and increased their other onboard sales by between 10 and 20% through the redemption of low value prize vouchers.
+<br/><br/>
+In 2004 we formed a joint venture company, Brandforce Marketing Ltd., with Brandforce Ltd., Ireland, to handle the Ryanair scratchcards, selling our shareholding to our partners in January 2009.
+<br/><br/>
+Travelcards Limited are constantly developing their product which now offers additional benefits to our clients including card sponsorship, database capture and other premium products.
+            </p>
+            <hr  />
+</div><!--history -->
+
+
+<div id="clients" class="hide"><!--clients -->
+<div class="titleDiv"><span class="title">Clients we have worked with:</span></div>
+			<hr  />
+<div id="clientImgDiv">
+
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/thomas_cook.jpg">Thomas Cook</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/albastar.jpg">Albastar</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/thomson.jpg">Thomson</a><br />
+
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/air_asia.jpg">Air Asia</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/air_europa.jpg">Air Europa</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/air_finland.jpg">Air Finland</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/alpha_retail.jpg">Alpha Retail</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/bmi.jpg">BMI</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/bmi_baby.jpg">BMI Baby</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/britannia.jpg">Britannia</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/britishjet.jpg">BritishJet</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/dfds_seaways.jpg">DFDS Seaways</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/easyjet.jpg">easyJet</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/envelop.jpg">envelop</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/flybe.jpg">flyBe</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/flyme.jpg">flyMe</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/futura.jpg">Futura</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/gategourmet.jpg">Gate Gourmet</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/hoverspeed.jpg">Hoverspeed</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/iberworld.jpg">Iberworld</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/inflight_service.jpg">Inflight Service</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/jet4you.jpg">jet4you</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/jettime.jpg">jettime</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/lsg_skychefs.jpg">LSG Skychefs</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/livingstone.jpg">Livingstone</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/lte.jpg">lte</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/monarch.jpg">Monarch</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/my_travel.jpg">my travel</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/myair.jpg">my air</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/nordic.jpg">nordic</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/novair.jpg">novair</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/orbest.jpg">orbest</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/premiair.jpg">premiair</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/primera_air.jpg">primera air</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/pullmantur.jpg">pullmantur</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/ryanair.jpg">Ryanair</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/sky_europe.jpg">Sky Europe</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/spanair.jpg">Spanair</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/stenaline.jpg">Stenaline</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/sterling_dk.jpg">Sterling DK</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/viking.jpg">Viking</a><br />
+<a class="clientA" href="http://www.travelcards.eu.com/images/reformatted/volar.jpg">Volar</a><br />
+
+<div id="img0" class="clientImg"></div>
+<div id="img1" class="clientImg"></div>
+<div id="img2" class="clientImg"></div>
+<div id="img3" class="clientImg"></div>
+
+</div>
+<hr  />
+</div><!--clients -->
+
+<div id="contact" class="hide"><!--contact -->
+   <div class="titleDiv"><span class="title">Contact details</span></div>
+    <hr  />
+    <p>           
+		For further information please contact: 
+	<br/><br/>
+  <div id="contactLeft">
+      <span class="heading2">UK</span>
+      <br>
+            Travelcards Ltd<br>PO Box 2003<br>Buckingham<br>MK18 7ZS<br>England<br>Tel: +44 (0)1280 848 993<br>Mail: mail@travelcards.eu.com<br>            <br>
+      <span class="heading2">Christopher Parsons</span>
+      <br>
+            Managing Partner<br>Mail: chris@travelcards.eu.com <br>UK Citizen, Certified Accountant.      <br><br>
+  </div>
+	<div id="contactRight">
+		<span id="europeIDRight">
+			<span class="heading2">Josephine Grieve</span>
+			<br/>
+            General Manager UK<br/>Mail: jo@travelcards.eu.com			<br/><br/>
+			<span class="heading2">Daniel Abrahams</span>
+			<br/>
+            IT, Graphics Design &amp; Customer Service<br/>Mail: dan.abrahams@travelcards.eu.com			<br/><br/><br/>
+			<!--
+      <span id="contactIMG">
+			    <a class="clientA" href="images/large-logo-tc_8bit.png">Merry Christmas from Travelcards.</a>
+			</span>
+    -->
+		</span>
+	</div>
+    </p>
+	<div style="clear:both;"></div>
+            <hr  />
+</div><!--contact -->
+
+
+
+
+
+<div id="privacyPolicy" class="hide"><!--privacyPolicy --> 
+
+  <div class="titleDiv"><span class="title">Our Privacy Policy</span></div>
+    <hr  />
+    <p>
+    This privacy policy sets out how Travelcards Ltd of Holy Oak Cottage, Upper Street, Tingewick, Buckingham, Buckinghamshire, MK18 4QN, United Kingdom uses and protects any information that you give Travelcards Ltd. when you use this website or participate in promotions administered by us.
+    </p>
+    <p>
+    Travelcards Ltd is committed to ensuring that your privacy is protected. Should we ask you to provide certain information by which you can be identified when using this website, then you can be assured that it will only be used in accordance with this privacy statement.
+    </p>
+    <p>
+    Travelcards Ltd may change this policy from time to time by updating this page. You should check this page from time to time to ensure that you are happy with any changes. This policy is effective from 1st May 2018.
+    </p>
+
+    <h2 class="title subTitle">What we collect</h2>
+    <p>
+     We may collect the following information:
+    <ul class="ul">
+      <li>
+        Full name, address, country, postcode, telephone, email address and travel information of participants in promotions administered by Travelcards Ltd.
+      </li>
+      <li>
+        Other information relevant to your participation and prize request.
+      </li>
+    </ul>
+    </p>
+
+    <h2 class="title subTitle">How we collect data </h2>
+    <p>
+    We may collect personal data:
+    <ul class="ul">
+      <li>When we meet you in person.</li>
+      <li>When you participate in promotions administered by us by post.</li>
+      <li>When we speak to you by telephone.</li>
+      <li>When you correspond with us by email.</li>
+    </ul>
+    </p>
+
+
+
+    <h2 class="title subTitle">What we do with the information we gather</h2>
+    <p>
+    We ask for this information in order to understand your needs and provide you with a better service, and in particular for the following reasons unless we have your express prior permission:
+    <ul class="ul">
+      <li>Communicate with you and enable you to access our services.</li>
+      <li>To process entries, select winners, notify winners and fulfil prizes.</li>
+      <li>Internal record keeping.</li>
+      <li>To improve our products and services.</li>
+    </ul>
+    </p>
+
+
+
+    <h2 class="title subTitle">Who will your information be shared with?</h2>
+    <p>
+    Your personal data will not be sold to any third parties. We will only share your information with third parties to fulfil our role and administer our services, and to enable the fulfilment of any prizes. If further consent is required to pass your personal data to third parties, e.g. for a holiday prize, you may be contacted in order to give your positive consent for this purpose. All information sharing is only done on the basis of it being necessary and to fulfil a legitimate business purpose.
+    </p>
+    <p>
+    Your personal data may also be shared if we are under a duty to disclose or share your personal data in order to comply with any legal obligation or in order to enforce or apply our terms of use on this website and other agreements. 
+    </p>
+
+    <h2 class="title subTitle">Security </h2>
+    <p>
+    We are committed to ensuring that your information is secure. In order to prevent unauthorised access or disclosure, we have put in place appropriate physical and electronic procedures to safeguard and secure the information we collect.
+    </p>
+
+    <h2 class="title subTitle">Cookie Policy </h2>
+    <p>
+    A cookie is a small file which asks permission to be placed on your computer’s hard drive. Once you agree, the file is added and the cookie helps analyse web traffic or lets you know when you visit a particular site. Cookies allow web applications to respond to you as an individual. The web application can tailor its operations to your needs, likes and dislikes by gathering and remembering information about your preferences.
+    </p>
+    <p>
+    We use traffic log cookies to identify which pages are being used. This helps us analyse data about web page traffic and improve our website. We only use this information for statistical analysis purposes and then the data is removed from the system.
+    </p>
+    <p>
+    Overall, cookies help us provide you with a better website, by enabling us to monitor which pages you find useful and which you do not. A cookie in no way gives us access to your computer or any information about you, other than the data you choose to share with us.
+    </p>
+    <p>
+    You can choose to accept or decline cookies. Most web browsers automatically accept cookies, but you can usually modify your browser setting to decline cookies if you prefer. This may prevent you from taking full advantage of the website.
+    </p>
+
+    <h2 class="title subTitle">How long we retain your information</h2>
+    <p>
+    We will retain your personal data for no longer than is necessary and in any event no longer than one year from the date of last use. Your personal data will then be deleted.
+    </p>
+    <h2 class="title subTitle">Links to other websites </h2>
+    <p>
+    Our website may contain links to other websites of interest. However, once you have used these links to leave our site, you should note that we do not have any control over that other website. Therefore, we cannot be responsible for the protection and privacy of any information that you provide whilst visiting such sites and such sites are not governed by this privacy statement. You should exercise caution and look at the privacy statement applicable to the website in question.
+    </p>
+
+    <h2 class="title subTitle">How do you access your data?</h2>
+    <p>
+    You have the right to access information held about you. If you would like to know what data is held about you, or if you would like to amend or delete any information held about you, please send an email to <a class="articleLink" href="mailto:mail@travelcards.eu.com">mail@travelcards.eu.com</a>. 
+    </p>
+    <br />
+    <hr  />
+</div><!--privacyPolicy -->
+
+
+  </div><!--end of content -->
+</div><!-- contentWrap -->
+
+<div id="mobileMenu"></div><!--mobile header div -->
+<div id="footerWrap">
+  <p class="promoter">
+    &#169;&nbsp;Travelcards Ltd, All Rights Reserved.<span class="menuNbsp">&nbsp;&nbsp;|&nbsp;&nbsp;</span><a class="footerLink" href="#_" onclick="hideAll(); resizeAction('privacyPolicy','false');">Privacy Policy</a>
+  </p>
+</div>
+
+</div><!--end of main div -->
+
+<script type='text/javascript'>
+loadImg();
+</script>
+
+</body>
+</html>
